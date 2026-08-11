@@ -1,8 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import { EMAIL_FORMS_DISABLED } from "@/lib/formsConfig";
+import FormsDisabledNotice from "./FormsDisabledNotice";
 
-export default function LeadMagnetForm({ leadMagnetSlug, title, description }) {
+export default function LeadMagnetForm(props) {
+  if (EMAIL_FORMS_DISABLED) return <FormsDisabledNotice />;
+  return <LeadMagnetFormActive {...props} />;
+}
+
+function LeadMagnetFormActive({ leadMagnetSlug, title, description }) {
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState("idle"); // idle | loading | ok | err

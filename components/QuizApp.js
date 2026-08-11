@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { EMAIL_FORMS_DISABLED } from "@/lib/formsConfig";
 
 const questions = [
   {
@@ -123,7 +124,7 @@ export default function QuizApp() {
       setStep(step + 1);
     } else {
       setArchetype(computeArchetype(next));
-      setPhase("email");
+      setPhase(EMAIL_FORMS_DISABLED ? "result" : "email");
     }
   }
 

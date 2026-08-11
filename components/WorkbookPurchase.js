@@ -1,8 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import { EMAIL_FORMS_DISABLED } from "@/lib/formsConfig";
+import FormsDisabledNotice from "./FormsDisabledNotice";
 
 export default function WorkbookPurchase() {
+  if (EMAIL_FORMS_DISABLED) return <FormsDisabledNotice />;
+  return <WorkbookPurchaseActive />;
+}
+
+function WorkbookPurchaseActive() {
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState("idle"); // idle | loading | err

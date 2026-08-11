@@ -1,8 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import { EMAIL_FORMS_DISABLED } from "@/lib/formsConfig";
+import FormsDisabledNotice from "./FormsDisabledNotice";
 
-export default function ContactForm({ source = "general", messagePlaceholder, submitLabel = "Отправить" }) {
+export default function ContactForm(props) {
+  if (EMAIL_FORMS_DISABLED) return <FormsDisabledNotice />;
+  return <ContactFormActive {...props} />;
+}
+
+function ContactFormActive({ source = "general", messagePlaceholder, submitLabel = "Отправить" }) {
   const [form, setForm] = useState({ name: "", contact: "", message: "" });
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState("idle"); // idle | loading | ok | err
