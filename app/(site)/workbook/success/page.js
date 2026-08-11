@@ -9,8 +9,8 @@ export default function WorkbookSuccessPage() {
   const [state, setState] = useState("checking"); // checking | paid | timeout | not_found
 
   useEffect(() => {
-    const token = new URLSearchParams(window.location.search).get("token");
-    if (!token) {
+    const paymentId = sessionStorage.getItem("workbookPaymentId");
+    if (!paymentId) {
       setState("not_found");
       return;
     }
@@ -20,11 +20,12 @@ export default function WorkbookSuccessPage() {
 
     async function poll() {
       try {
-        const res = await fetch(`/api/payment-status?token=${encodeURIComponent(token)}`);
+        const res = await fetch(`/api/payment-status?paymentId=${encodeURIComponent(paymentId)}`);
         const data = await res.json();
         if (cancelled) return;
 
         if (data.status === "paid") {
+          sessionStorage.removeItem("workbookPaymentId");
           setState("paid");
           return;
         }

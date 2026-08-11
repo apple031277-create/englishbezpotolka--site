@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
-import { client, writeClient } from "@/lib/sanity/client";
+import { client } from "@/lib/sanity/client";
 import { leadMagnetBySlugQuery } from "@/lib/sanity/queries";
-import { pushToUnisender } from "@/lib/unisender";
+import { pushToUnisender, sendUnisenderTransactionalEmail } from "@/lib/unisender";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -19,18 +19,14 @@ export async function POST(request) {
     return NextResponse.json({ error: "lead magnet not configured" }, { status: 404 });
   }
 
-  try {
-    await writeClient().create({
-      _type: "subscriber",
-      email,
-      leadMagnet: { _type: "reference", _ref: leadMagnet._id },
-      subscribedAt: new Date().toISOString(),
-    });
-  } catch {
-    return NextResponse.json({ error: "subscribe failed" }, { status: 502 });
-  }
-
+  // Email нигде не сохраняется на нашей стороне — только транзитом в Unisender.
   await pushToUnisender(email, leadMagnet.mailingListId);
+  await sendUnisenderTransactionalEmail({
+    email,
+    listId: leadMagnet.mailingListId,
+    subject: `Ваш гайд «${leadMagnet.title}»`,
+    html: `<p>Спасибо! Вот ссылка на гайд «${leadMagnet.title}»:</p><p><a href="${leadMagnet.pdfUrl}">${leadMagnet.pdfUrl}</a></p>`,
+  });
 
   return NextResponse.json({ ok: true, downloadUrl: leadMagnet.pdfUrl });
 }

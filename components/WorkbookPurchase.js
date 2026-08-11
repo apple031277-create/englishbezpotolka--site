@@ -26,6 +26,7 @@ function WorkbookPurchaseActive() {
       if (!res.ok) throw new Error("request failed");
       const data = await res.json();
       if (!data.confirmationUrl) throw new Error("no confirmation url");
+      if (data.paymentId) sessionStorage.setItem("workbookPaymentId", data.paymentId);
       window.location.href = data.confirmationUrl;
     } catch {
       setStatus("err");
