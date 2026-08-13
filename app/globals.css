@@ -451,6 +451,13 @@ p:last-child { margin-bottom: 0; }
 }
 .quiz-result-card .btn { margin-top: 18px; }
 
+/* Trainer inputs (search, exercise answers) outside .contact-form */
+.trainer-input {
+  width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--paper); color: var(--ink); font-size: 14px; font-family: inherit;
+  resize: vertical;
+}
+
 /* Footer */
 footer.site-footer { padding: 40px 0 56px; text-align: center; }
 .watermark { font-size: 12px; letter-spacing: 1px; color: var(--ink-soft); }

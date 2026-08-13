@@ -1,0 +1,52 @@
+// Схема БД для платформы изучения слов (tripwire/full) — см. план
+// D:\ClaudeShared\plans\словарная-платформа-тарифы.md
+//
+// Пересмотрено 2026-08-13: доступ к Full — по анонимному токену, не по
+// аккаунту email+пароль. Ни в одной таблице нет полей ПДн (email/имя/пароль),
+// поэтому RU-хостинг для этой БД не требуется — токен и данные под его ключом
+// не идентифицируют личность (см. план, раздел «Блокер №2»).
+//
+// Контент слов (10/20/100) — статические данные в репозитории, не в этой БД.
+//
+// dev: SQLite (DATABASE_URL="file:./dev.db" в .env.local, файл не в git).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Product {
+  id    String @id @default(cuid())
+  name  String
+  price Int
+  type  String // "tripwire" | "full"
+
+  accessTokens AccessToken[]
+}
+
+// Единственный ключ доступа к Full — сам токен, без email/имени рядом.
+// Письмо со ссылкой /trainer?token=... уходит транзитом через Unisender,
+// связь токен↔email на нашей стороне нигде не хранится.
+model AccessToken {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  productId String
+  createdAt DateTime @default(now())
+  active    Boolean  @default(true)
+
+  product  Product        @relation(fields: [productId], references: [id])
+  progress TokenProgress?
+}
+
+// Бэкап прогресса из localStorage, ключ — токен. data хранит тот же JSON,
+// что и localStorage на клиенте (completedWords/learningPlan/wordOfTheDay/...).
+model TokenProgress {
+  token     String   @id
+  data      String
+  updatedAt DateTime @updatedAt
+
+  accessToken AccessToken @relation(fields: [token], references: [token])
+}

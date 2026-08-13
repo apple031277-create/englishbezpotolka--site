@@ -9,6 +9,7 @@ const links = [
   { href: "/level-up", label: "Повышение уровня" },
   { href: "/format", label: "Формат и цены" },
   { href: "/workbook", label: "Воркбук" },
+  { href: "/words", label: "Слова" },
   { href: "/reviews", label: "Отзывы" },
   { href: "/bot", label: "Тест" },
   { href: "/blog", label: "Статьи" },
