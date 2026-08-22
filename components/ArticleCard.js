@@ -20,7 +20,7 @@ export default function ArticleCard({ article }) {
     <Link className="blog-card" href={`/blog/${article.slug}`}>
       <div className="blog-card-cover">
         {cover && (
-          <Image src={cover} alt="" fill sizes="(max-width: 640px) 100vw, 33vw" />
+          <Image src={cover} alt={article.coverImage?.alt || article.title} fill sizes="(max-width: 640px) 100vw, 33vw" />
         )}
       </div>
       <div className="blog-card-date">{formatDate(article.publishedAt)}</div>

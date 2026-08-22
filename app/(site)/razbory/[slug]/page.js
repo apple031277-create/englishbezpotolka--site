@@ -92,7 +92,7 @@ export default async function RazborPage({ params }) {
 
         {coverUrl && (
           <div className="article-cover" style={{ maxWidth: 620 }}>
-            <Image src={coverUrl} alt="" fill sizes="(max-width: 620px) 100vw, 620px" priority />
+            <Image src={coverUrl} alt={razbor.coverImage?.alt || razbor.title} fill sizes="(max-width: 620px) 100vw, 620px" priority />
           </div>
         )}
 

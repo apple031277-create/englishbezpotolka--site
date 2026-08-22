@@ -88,7 +88,7 @@ export default async function ArticlePage({ params }) {
 
         {coverUrl && (
           <div className="article-cover">
-            <Image src={coverUrl} alt="" fill sizes="(max-width: 720px) 100vw, 720px" priority />
+            <Image src={coverUrl} alt={article.coverImage?.alt || article.title} fill sizes="(max-width: 720px) 100vw, 720px" priority />
           </div>
         )}
 
