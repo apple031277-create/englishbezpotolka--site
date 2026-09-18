@@ -4,8 +4,8 @@ import { useState } from "react";
 import { EMAIL_FORMS_DISABLED } from "@/lib/formsConfig";
 import FormsDisabledNotice from "./FormsDisabledNotice";
 
-export default function ContactForm(props) {
-  if (EMAIL_FORMS_DISABLED) return <FormsDisabledNotice />;
+export default function ContactForm({ disabledIntro, ...props }) {
+  if (EMAIL_FORMS_DISABLED) return <FormsDisabledNotice intro={disabledIntro} />;
   return <ContactFormActive {...props} />;
 }
 

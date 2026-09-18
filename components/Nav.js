@@ -5,17 +5,14 @@ import Link from "next/link";
 
 const links = [
   { href: "/exams", label: "Экзамены" },
+  { href: "/ege", label: "ЕГЭ" },
   { href: "/olympiads", label: "Олимпиады" },
   { href: "/level-up", label: "Повышение уровня" },
-  { href: "/format", label: "Формат и цены" },
   { href: "/workbook", label: "Воркбук" },
-  { href: "/words", label: "Слова" },
   { href: "/reviews", label: "Отзывы" },
   { href: "/bot", label: "Тест" },
   { href: "/blog", label: "Статьи" },
   { href: "/razbory", label: "Разборы" },
-  { href: "/faq", label: "Вопросы" },
-  { href: "/social", label: "Соцсети" },
 ];
 
 export default function Nav() {

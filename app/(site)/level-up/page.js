@@ -1,4 +1,4 @@
-import Link from "next/link";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata = {
   title: "Повышение уровня",
@@ -28,7 +28,28 @@ const items = [
   },
 ];
 
+const faq = [
+  {
+    q: "С какого уровня можно начать?",
+    a: "Работаю с уровня B2 и выше — с теми, кто уже говорит и понимает, но чувствует, что упёрся в потолок. Если не уверены в своём уровне — пройдите тест «Какой вы ученик английского» на странице /bot, там же личные рекомендации.",
+  },
+  {
+    q: "Сколько времени нужно, чтобы перейти с B2 на C1?",
+    a: "Зависит от того, сколько времени вы готовы уделять и какой у вас исходный уровень внутри B2 — точный срок никто честно не назовёт заранее. Что могу сказать точно: прогресс на этом уровне почти всегда про точность и нюансы, а не про объём новых знаний, поэтому системная работа даёт результат быстрее, чем кажется.",
+  },
+];
+
 export default function LevelUpPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+
   return (
     <section>
       <div className="wrap">
@@ -50,10 +71,33 @@ export default function LevelUpPage() {
             </div>
           ))}
         </div>
-        <p className="lede" style={{ textAlign: "center", marginTop: 40 }}>
-          Готовы к индивидуальным занятиям? <Link href="/format">Формат и стоимость →</Link>
-        </p>
+
+        <div className="faq-list" style={{ marginTop: 40 }}>
+          {faq.map((item) => (
+            <details className="faq-item" key={item.q}>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+
+        <div className="article-body" style={{ marginTop: 40, marginBottom: 32 }}>
+          <p>
+            Занятия — индивидуальные, онлайн, по 60 минут. Периодичность
+            подбираем вместе, исходя из вашей цели и темпа. Стоимость — в
+            личных сообщениях.
+          </p>
+        </div>
+        <ContactForm
+          source="level-up"
+          messagePlaceholder="Например: сколько сейчас говорите/пишете по-английски и что хотите изменить"
+          submitLabel="Обсудить занятия"
+        />
       </div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </section>
   );
 }

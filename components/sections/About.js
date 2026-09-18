@@ -16,8 +16,8 @@ export default function About() {
           </p>
         </div>
         <blockquote className="pull-quote">
-          Люди с хорошим уровнем, которым не хватало последнего шага — вот для
-          кого этот канал.
+          Люди с хорошим уровнем, которым не хватает последнего шага — вот с
+          кем я работаю.
         </blockquote>
       </div>
     </section>

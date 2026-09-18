@@ -16,7 +16,32 @@ export const metadata = {
 
 const units = ["Work & Study", "Family & Friends", "Food", "Hobbies & Free Time", "Health"];
 
+const faq = [
+  {
+    q: "Сколько стоит воркбук и что в нём?",
+    a: "590 ₽ — 5 юнитов, 10 слов и 7 упражнений на юнит, с ответами для самопроверки.",
+  },
+  {
+    q: "Как оплатить воркбук?",
+    a: "Картой или через СБП прямо на этой странице. Ссылка на скачивание PDF появляется здесь же сразу после оплаты.",
+  },
+  {
+    q: "Можно ли вернуть деньги за воркбук?",
+    a: "Цифровой товар не подлежит возврату после того, как вы скачали файл. Если оплата прошла, а ссылка не появилась — напишите на natalia.bobrova03@yandex.ru, решим.",
+  },
+];
+
 export default function WorkbookPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+
   return (
     <section>
       <div className="wrap wb-layout">
@@ -74,6 +99,21 @@ export default function WorkbookPage() {
           </p>
         </div>
       </div>
+
+      <div className="wrap">
+        <div className="faq-list" style={{ marginTop: 40 }}>
+          {faq.map((item) => (
+            <details className="faq-item" key={item.q}>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </section>
   );
 }

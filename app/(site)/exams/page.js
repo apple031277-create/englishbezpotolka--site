@@ -1,4 +1,4 @@
-import Link from "next/link";
+import ContactForm from "@/components/ContactForm";
 import ExamsTabs from "@/components/sections/ExamsTabs";
 import LeadMagnetForm from "@/components/LeadMagnetForm";
 import { client } from "@/lib/sanity/client";
@@ -20,8 +20,24 @@ export const metadata = {
   },
 };
 
+const faq = [
+  {
+    q: "К каким экзаменам вы готовите?",
+    a: "IELTS, TOEFL и Cambridge English — FCE, CAE, CPE. Подробности по каждому — во вкладках выше. Отдельно готовлю к ЕГЭ и к олимпиадам по английскому языку.",
+  },
+];
+
 export default async function ExamsPage() {
   const leadMagnet = await client.fetch(leadMagnetBySlugQuery, { slug: "putanitsa-10-par" });
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
 
   return (
     <section>
@@ -35,6 +51,16 @@ export default async function ExamsPage() {
           </p>
         </div>
         <ExamsTabs />
+
+        <div className="faq-list" style={{ marginTop: 40 }}>
+          {faq.map((item) => (
+            <details className="faq-item" key={item.q}>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+
         {leadMagnet && (
           <LeadMagnetForm
             leadMagnetSlug={leadMagnet.slug}
@@ -42,10 +68,23 @@ export default async function ExamsPage() {
             description={leadMagnet.description}
           />
         )}
-        <p className="lede" style={{ textAlign: "center", marginTop: 32 }}>
-          Готовы к индивидуальным занятиям? <Link href="/format">Формат и стоимость →</Link>
-        </p>
+
+        <div className="article-body" style={{ marginTop: 32, marginBottom: 32 }}>
+          <p>
+            Занятия — индивидуальные, онлайн, по 60 минут, под формат
+            конкретного экзамена. Стоимость — в личных сообщениях.
+          </p>
+        </div>
+        <ContactForm
+          source="exams"
+          messagePlaceholder="Например: какой экзамен и когда сдаёте"
+          submitLabel="Обсудить подготовку"
+        />
       </div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </section>
   );
 }
