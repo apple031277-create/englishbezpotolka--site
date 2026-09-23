@@ -20,6 +20,17 @@ export const metadata = {
   },
 };
 
+const results = [
+  {
+    title: "IELTS 7.5",
+    text: "Пришла с уровня B2, готовились 7 месяцев.",
+  },
+  {
+    title: "TOEFL 119",
+    text: "Пришла с B1: год до B2, потом ещё год на подготовку к экзамену.",
+  },
+];
+
 const faq = [
   {
     q: "К каким экзаменам вы готовите?",
@@ -52,7 +63,17 @@ export default async function ExamsPage() {
         </div>
         <ExamsTabs />
 
-        <div className="faq-list" style={{ marginTop: 40 }}>
+        <div className="eyebrow" style={{ marginTop: 40 }}>Результаты учеников</div>
+        <div className="method-grid" style={{ marginBottom: 40 }}>
+          {results.map((item) => (
+            <div className="method-item" key={item.title}>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="faq-list">
           {faq.map((item) => (
             <details className="faq-item" key={item.q}>
               <summary>{item.q}</summary>

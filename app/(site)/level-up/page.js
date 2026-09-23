@@ -28,6 +28,25 @@ const items = [
   },
 ];
 
+const results = [
+  {
+    title: "A2 → поступление в аспирантуру",
+    text: "8 месяцев подготовки к вступительному экзамену — сдала, бюджет.",
+  },
+  {
+    title: "B1 → C1",
+    text: "Два года занятий, сейчас продолжает — есть куда расти дальше.",
+  },
+  {
+    title: "B2 → C1",
+    text: "Начали два года назад, сейчас на C1.",
+  },
+  {
+    title: "B1 → C1",
+    text: "Начали три года назад, сейчас на C1.",
+  },
+];
+
 const faq = [
   {
     q: "С какого уровня можно начать?",
@@ -72,7 +91,17 @@ export default function LevelUpPage() {
           ))}
         </div>
 
-        <div className="faq-list" style={{ marginTop: 40 }}>
+        <div className="eyebrow" style={{ marginTop: 40 }}>Результаты учеников</div>
+        <div className="method-grid" style={{ marginBottom: 40 }}>
+          {results.map((item, i) => (
+            <div className="method-item" key={i}>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="faq-list">
           {faq.map((item) => (
             <details className="faq-item" key={item.q}>
               <summary>{item.q}</summary>
