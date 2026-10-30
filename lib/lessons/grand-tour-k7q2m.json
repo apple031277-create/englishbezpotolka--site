@@ -1,0 +1,369 @@
+{
+  "slug": "grand-tour-k7q2m",
+  "title": "The Grand Tour, 2.0",
+  "level": "CPE",
+  "source": {
+    "label": "Ted Scheinman, Aeon (2014) · Read the essay",
+    "url": "https://aeon.co/essays/is-today-s-global-travel-any-better-than-the-grand-tour"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "title": "Warm-up",
+      "paragraphs": [
+        "Summarise the essay's central claim in ONE sentence.",
+        "Which image or moment stayed with you most, and why?"
+      ]
+    },
+    {
+      "type": "flipset",
+      "title": "Discussion",
+      "hint": "Answer the question aloud, then flip the card to check which words and phrases you can use.",
+      "cards": [
+        {
+          "front": "What is the key difference between the modern Grand Tour and the historical one?",
+          "back": ["premised on", "pluralist curiosity", "worthy of the name", "the moneyed classes"]
+        },
+        {
+          "front": "Why is a failed traveller better than a complacent tourist? How does it connect with erudition?",
+          "back": ["erudition", "edify", "check off", "a case of"]
+        },
+        {
+          "front": "Why does the essay open on Vesuvius with the local teenager?",
+          "back": ["the impulse is to", "edify", "the residue of"]
+        },
+        {
+          "front": "How does the author feel about 18th-century English travellers?",
+          "back": ["soi-disant", "fop", "a poor sap of a", "fleshpots", "at odds with"]
+        },
+        {
+          "front": "What is the \"fundamental hypocrisy\" of the traveller? Is the author implicated?",
+          "back": ["leaving aside", "a lifestyle accessory", "pad the résumé", "soi-disant"]
+        },
+        {
+          "front": "Does the author's admission about privilege undermine his thesis?",
+          "back": ["contingent on", "at one's peril", "ambit", "the moneyed classes"]
+        },
+        {
+          "front": "What does soi-disant reveal about the author's attitude?",
+          "back": ["soi-disant", "pad the résumé", "in spite of myself"]
+        },
+        {
+          "front": "Paraphrase \"premised on the notion of a cultural centre\" in two different ways.",
+          "back": ["premised on", "contingent on", "a case of"]
+        },
+        {
+          "front": "In what sense is travelling \"ecstatic\"?",
+          "back": ["at odds with", "the residue of", "in spite of myself"]
+        },
+        {
+          "front": "The tourist has \"a number of sites to check off\"; the traveller \"admits ignorance\". What technique is this?",
+          "back": ["check off", "a poor sap of a", "fop", "unmixed with"]
+        },
+        {
+          "front": "Why does the essay end with Milton?",
+          "back": ["the residue of", "ambit", "unmixed with", "worthy of the name"]
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Vocabulary 1 · Irony and attitude",
+      "items": [
+        { "phrase": "soi-disant", "definition": "calling oneself something, usually with a hint that the claim is doubtful", "example": "these soi-disant 'journeys of self-discovery', these shufflings through the Louvre", "mark": "soi-disant" },
+        { "phrase": "a poor sap of a…", "definition": "an unlucky, rather foolish person stuck with an unpleasant job (informal)", "example": "especially those chaperoned by some poor sap of a tutor", "mark": "poor sap of a" },
+        { "phrase": "in spite of myself", "definition": "despite your own wish or intention", "example": "compelled to record my moments abroad in spite of myself", "mark": "in spite of myself" },
+        { "phrase": "check off", "definition": "mark an item as done on a list", "example": "A tourist has a number of sites to check off", "mark": "check off" }
+      ]
+    },
+    {
+      "type": "matching",
+      "id": "vocab-1-match",
+      "title": "Vocabulary 1 · Irony and attitude · Match",
+      "pairs": [
+        { "term": "soi-disant", "definition": "calling oneself something, usually with a hint that the claim is doubtful" },
+        { "term": "a poor sap of a…", "definition": "an unlucky, rather foolish person stuck with an unpleasant job (informal)" },
+        { "term": "in spite of myself", "definition": "despite your own wish or intention" },
+        { "term": "check off", "definition": "mark an item as done on a list" }
+      ]
+    },
+    {
+      "type": "gapfill",
+      "id": "vocab-1-gap",
+      "title": "Vocabulary 1 · Irony and attitude · Fill the gaps",
+      "bank": ["soi-disant", "poor sap of a", "in spite of myself", "check off"],
+      "items": [
+        { "text": "The panel was full of {} experts who had never run a single project.", "answers": ["soi-disant"] },
+        { "text": "I laughed {}, though I had promised myself to stay serious.", "answers": ["in spite of myself"] },
+        { "text": "He was some {} junior clerk left to explain the delay to furious customers.", "answers": ["poor sap of a"] },
+        { "text": "On day one he had a list of museums to {} before lunch.", "answers": ["check off"] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Vocabulary 2 · Logic and linking",
+      "items": [
+        { "phrase": "be premised on", "definition": "be based on an assumption", "example": "The Grand Tour in its golden age was premised on the notion of a cultural centre", "mark": "premised on" },
+        { "phrase": "be contingent on", "definition": "depend on a condition", "example": "contingent on whether you know a friendly native", "mark": "contingent on" },
+        { "phrase": "be at odds with", "definition": "be in conflict or disagreement with", "example": "found itself at odds with a stylised English provincialism that was the code of the Grand Tour", "mark": "at odds with" },
+        { "phrase": "leaving aside…", "definition": "not considering something for the moment", "example": "Leaving aside sordid phenomena such as narcotourism, there is a fundamental hypocrisy in the heart of the traveller", "mark": "Leaving aside" },
+        { "phrase": "at one's (own) peril", "definition": "with the risk of serious harm to yourself", "example": "that we ignore conditions in the Third World at our own peril", "mark": "at our own peril" },
+        { "phrase": "the residue of…", "definition": "what remains of something after the main part is gone", "example": "We find the residue of this tradition in study-abroad programmes, semesters at sea, exchange programmes, gap years", "mark": "the residue of" }
+      ]
+    },
+    {
+      "type": "matching",
+      "id": "vocab-2-match",
+      "title": "Vocabulary 2 · Logic and linking · Match",
+      "pairs": [
+        { "term": "be premised on", "definition": "be based on an assumption" },
+        { "term": "be contingent on", "definition": "depend on a condition" },
+        { "term": "be at odds with", "definition": "be in conflict or disagreement with" },
+        { "term": "leaving aside…", "definition": "not considering something for the moment" },
+        { "term": "at one's (own) peril", "definition": "with the risk of serious harm to yourself" },
+        { "term": "the residue of…", "definition": "what remains of something after the main part is gone" }
+      ]
+    },
+    {
+      "type": "gapfill",
+      "id": "vocab-2-gap",
+      "title": "Vocabulary 2 · Logic and linking · Fill the gaps",
+      "bank": ["premised on", "contingent on", "at odds with", "leaving aside", "at their peril", "the residue of"],
+      "items": [
+        { "text": "The whole scheme was {} the assumption that demand would keep rising.", "answers": ["premised on"] },
+        { "text": "Success is {} funding being approved by March.", "answers": ["contingent on"] },
+        { "text": "His public statements are {} his private emails.", "answers": ["at odds with"] },
+        { "text": "{} the cost, the plan has one serious flaw.", "answers": ["leaving aside", "setting aside"] },
+        { "text": "Anyone who dismisses the warning does so {}.", "answers": ["at their peril", "at their own peril"] },
+        { "text": "The building still carries {} its Victorian past.", "answers": ["the residue of"] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Vocabulary 3 · Education and society",
+      "items": [
+        { "phrase": "edify", "definition": "improve someone morally or intellectually (formal, often ironic)", "example": "The stated goal was to edify England's future ruling class in aesthetic and political terms", "mark": "edify" },
+        { "phrase": "the moneyed classes", "definition": "the wealthy part of society", "example": "temporary migrations among England's moneyed classes", "mark": "moneyed classes" },
+        { "phrase": "erudition", "definition": "deep learning gained through study", "example": "to seek erudition in its original etymological sense – ex-rudis: being led out of rude ignorance", "mark": "erudition" },
+        { "phrase": "pluralist curiosity", "definition": "interest that welcomes many centres and viewpoints instead of one", "example": "a reassuringly pluralist curiosity born less of a desire to pad the résumé than of the conviction", "mark": "pluralist curiosity" },
+        { "phrase": "pad the résumé", "definition": "make a CV look longer or more impressive", "example": "a reassuringly pluralist curiosity born less of a desire to pad the résumé than of the conviction", "mark": "pad the résumé" },
+        { "phrase": "a lifestyle accessory", "definition": "something owned or done mainly to display one's way of life", "example": "for whom European travel was a lifestyle accessory, an aesthetic performance, an imitative pilgrimage", "mark": "a lifestyle accessory" },
+        { "phrase": "ambit", "definition": "the range or area covered by something", "example": "Our world, in its humanistic and political ambit, is more massive and complicated than Enlightenment-era Christendom", "mark": "ambit" }
+      ]
+    },
+    {
+      "type": "matching",
+      "id": "vocab-3-match",
+      "title": "Vocabulary 3 · Education and society · Match",
+      "pairs": [
+        { "term": "edify", "definition": "improve someone morally or intellectually (formal, often ironic)" },
+        { "term": "the moneyed classes", "definition": "the wealthy part of society" },
+        { "term": "erudition", "definition": "deep learning gained through study" },
+        { "term": "pluralist curiosity", "definition": "interest that welcomes many centres and viewpoints instead of one" },
+        { "term": "pad the résumé", "definition": "make a CV look longer or more impressive" },
+        { "term": "a lifestyle accessory", "definition": "something owned or done mainly to display one's way of life" },
+        { "term": "ambit", "definition": "the range or area covered by something" }
+      ]
+    },
+    {
+      "type": "gapfill",
+      "id": "vocab-3-gap",
+      "title": "Vocabulary 3 · Education and society · Fill the gaps",
+      "bank": ["edify", "erudition", "a lifestyle accessory", "pad the résumé", "ambit", "the moneyed classes"],
+      "items": [
+        { "text": "The museum aims to {} visitors, not merely to entertain them.", "answers": ["edify"] },
+        { "text": "Her {} showed in every footnote.", "answers": ["erudition"] },
+        { "text": "For some people, a yoga retreat is just {}.", "answers": ["a lifestyle accessory"] },
+        { "text": "Volunteering abroad only to {} is a common criticism of gap-year programmes.", "answers": ["pad the résumé"] },
+        { "text": "Such questions fall outside the {} of this inquiry.", "answers": ["ambit"] },
+        { "text": "Opera was once the preserve of {}.", "answers": ["the moneyed classes"] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Vocabulary 4 · Patterns",
+      "items": [
+        { "phrase": "it was a case of V-ing", "definition": "the situation essentially consisted in doing something", "example": "Basically, it was a case of sending England's future rulers into dens of Catholic culture", "mark": "it was a case of" },
+        { "phrase": "the impulse is to…", "definition": "the first natural urge is to", "example": "When you're speaking a dead language and someone joins you, the impulse is to treat him like a friendly ghost", "mark": "the impulse is to" },
+        { "phrase": "no X is unmixed with Y", "definition": "every X contains some Y (formal)", "example": "No tradition is unmixed with evil, and no spot is thoroughly sacred", "mark": "unmixed with" },
+        { "phrase": "to be worthy of the name", "definition": "to deserve to be called that", "example": "A modern Grand Tour, to be worthy of the name, must be without centre", "mark": "to be worthy of the name" }
+      ]
+    },
+    {
+      "type": "matching",
+      "id": "vocab-4-match",
+      "title": "Vocabulary 4 · Patterns · Match",
+      "pairs": [
+        { "term": "it was a case of V-ing", "definition": "the situation essentially consisted in doing something" },
+        { "term": "the impulse is to…", "definition": "the first natural urge is to" },
+        { "term": "no X is unmixed with Y", "definition": "every X contains some Y (formal)" },
+        { "term": "to be worthy of the name", "definition": "to deserve to be called that" }
+      ]
+    },
+    {
+      "type": "gapfill",
+      "id": "vocab-4-gap",
+      "title": "Vocabulary 4 · Patterns · Fill the gaps",
+      "bank": ["worthy of the name", "the impulse is to", "it was a case of", "unmixed with"],
+      "items": [
+        { "text": "A museum, to be {}, should do more than store objects.", "answers": ["worthy of the name"] },
+        { "text": "When someone cries, {} comfort them at once.", "answers": ["the impulse is to"] },
+        { "text": "{} choosing the lesser evil.", "answers": ["it was a case of", "a case of"] },
+        { "text": "No victory is {} loss.", "answers": ["unmixed with"] }
+      ]
+    },
+    {
+      "type": "vocab",
+      "title": "Vocabulary 5 · For recognition",
+      "items": [
+        { "phrase": "fleshpots", "definition": "places offering sensual pleasure", "example": "spending – as Alexander Pope tells us in The Dunciad (1743) – equal time in the fleshpots", "mark": "fleshpots" },
+        { "phrase": "fop", "definition": "a man too concerned about his clothes and manners", "example": "Pope's well-schooled fop trots out what little Latin he can summon through a haze of drink", "mark": "fop" },
+        { "phrase": "felonious", "definition": "criminal (here used jokingly)", "example": "I have been a delinquent traveller (though rarely felonious), an idle traveller", "mark": "felonious" }
+      ]
+    },
+    {
+      "type": "matching",
+      "id": "vocab-5-match",
+      "title": "Vocabulary 5 · For recognition · Match",
+      "pairs": [
+        { "term": "fleshpots", "definition": "places offering sensual pleasure" },
+        { "term": "fop", "definition": "a man too concerned about his clothes and manners" },
+        { "term": "felonious", "definition": "criminal (here used jokingly)" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "id": "part5",
+      "title": "Reading · Part 5",
+      "instructions": "Choose the answer (A, B, C or D) which fits best according to the text.",
+      "questions": [
+        {
+          "prompt": "When the author describes the Grand Tour as \"sending England's future rulers into dens of Catholic culture\", he is highlighting",
+          "options": [
+            "the tour's secret aim of converting young men.",
+            "a contradiction in expecting them to absorb a culture they were meant to remain wary of.",
+            "the punishment of badly behaved heirs.",
+            "the tour's success in teaching Latin."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "The phrase \"these soi-disant 'journeys of self-discovery', these shufflings through the Louvre\" reveals the author's attitude to be",
+          "options": [
+            "admiring of the tourists' ambition.",
+            "resentful of the Louvre's crowds.",
+            "mildly mocking of the pretensions attached to modern travel.",
+            "indifferent to how people travel."
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "\"The traveller is a sort of Heisenberg optic, eager to see what a country looks like when he's not there.\" The point of this analogy is that",
+          "options": [
+            "travellers need scientific training.",
+            "observing a place alters it, so the traveller's wish is self-defeating.",
+            "countries deliberately behave differently for visitors.",
+            "photographs always distort reality."
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "The distinction between tourist and traveller that the author endorses is intended to show that",
+          "options": [
+            "famous sites are worthless.",
+            "good itineraries make a traveller fail.",
+            "humility and openness matter more than where one goes.",
+            "only unplanned trips count as travel."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "type": "gapfill",
+      "id": "word-formation",
+      "title": "Use of English · Word formation",
+      "instructions": "Form one word from the word in capitals to fit the gap.",
+      "items": [
+        { "text": "His {} of the Grand Tourist is gentle but unmistakable.", "hint": "PORTRAY", "answers": ["portrayal"] },
+        { "text": "There is a fundamental {} in condemning mass tourism from a plane seat.", "hint": "HYPOCRITE", "answers": ["hypocrisy"] },
+        { "text": "Few readers would dispute the {} of his claim that travel depends on privilege.", "hint": "VALID", "answers": ["validity"] },
+        { "text": "The tour's {} on Rome now seems parochial.", "hint": "RELY", "answers": ["reliance"] },
+        { "text": "Sterne's travellers are, above all, hopelessly {} for what they meet.", "hint": "PREPARE", "answers": ["unprepared"] },
+        { "text": "Backpackers are {} more varied in their destinations than their forebears.", "hint": "CONSIDER", "answers": ["considerably"] },
+        { "text": "The essay ends on a note of {} rather than triumph.", "hint": "REVERE", "answers": ["reverence"] },
+        { "text": "Self-discovery has become almost {} as a gap-year product.", "hint": "MARKET", "answers": ["marketable"] }
+      ]
+    },
+    {
+      "type": "gapfill",
+      "id": "key-word-transformation",
+      "title": "Use of English · Key word transformation",
+      "instructions": "Complete the second sentence so that it means the same as the first. Use the word given, unchanged. Write between three and six words in the gap.",
+      "items": [
+        {
+          "lead": "The Grand Tour rested on the idea that culture had a single centre.",
+          "keyword": "PREMISED",
+          "text": "The Grand Tour {} the idea that culture had a single centre.",
+          "answers": ["was premised on"]
+        },
+        {
+          "lead": "How much you learn abroad depends on whether you know a friendly local.",
+          "keyword": "CONTINGENT",
+          "text": "What you learn abroad {} you know a friendly local.",
+          "answers": ["is contingent on whether"]
+        },
+        {
+          "lead": "Their plans conflicted with the code of the Grand Tour.",
+          "keyword": "ODDS",
+          "text": "Their plans {} the code of the Grand Tour.",
+          "answers": ["were at odds with"]
+        },
+        {
+          "lead": "If we do not consider the cost, the trip was a triumph.",
+          "keyword": "ASIDE",
+          "text": "{} the cost, the trip was a triumph.",
+          "answers": ["leaving aside", "setting aside"]
+        },
+        {
+          "lead": "He recorded his moments abroad although he did not want to.",
+          "keyword": "SPITE",
+          "text": "He recorded his moments abroad {} himself.",
+          "answers": ["in spite of"]
+        },
+        {
+          "lead": "Essentially, the aim was to send the future rulers into foreign cultures.",
+          "keyword": "CASE",
+          "text": "It was {} sending the future rulers into foreign cultures.",
+          "answers": ["a case of"]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Self-debate",
+      "paragraphs": [
+        "You argue both sides yourself. Round 1: defend the motion. Round 2: dismantle your own arguments. Round 3: give a position that credits both sides."
+      ],
+      "quote": "Modern global travel has made us no wiser than the Grand Tour made its gentlemen."
+    },
+    {
+      "type": "timer",
+      "label": "Round 1 · FOR",
+      "prompt": "There is a fundamental hypocrisy in… / It is contingent on a certain privilege… / The residue of the tradition is plain to see in…",
+      "seconds": 180
+    },
+    {
+      "type": "timer",
+      "label": "Round 2 · AGAINST",
+      "prompt": "Granted, X; that said, it would be naive to… / Leaving aside…, the shift away from a cultural centre is… / We ignore the wider world at our peril.",
+      "seconds": 180
+    },
+    {
+      "type": "timer",
+      "label": "Round 3 · SYNTHESIS",
+      "prompt": "The truth lies somewhere in between: … / Neither position is tenable without qualification.",
+      "seconds": 120
+    }
+  ]
+}
