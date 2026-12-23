@@ -1,17 +1,23 @@
-import TrainerGate from "@/components/TrainerGate";
+import FormsDisabledNotice from "@/components/FormsDisabledNotice";
 
 export const metadata = {
   title: "Тренажёр",
-  robots: { index: false, follow: false }, // приватная, доступ по токену — не для поиска
+  robots: { index: false, follow: false }, // служебная страница — не для поиска
 };
 
-export default async function TrainerPage({ searchParams }) {
-  const { token } = await searchParams;
-
+export default function TrainerPage() {
   return (
     <section>
       <div className="wrap">
-        <TrainerGate token={typeof token === "string" ? token : null} />
+        <div className="page-header">
+          <div className="eyebrow">Тренажёр</div>
+          <h1>Тренажёр переезжает</h1>
+          <p className="lede">
+            Старые ссылки с доступом сейчас не работают — сайт переехал на новую платформу.
+            Если вы покупали доступ к тренажёру, напишите нам — вышлем рабочую ссылку в течение дня:
+          </p>
+        </div>
+        <FormsDisabledNotice />
       </div>
     </section>
   );

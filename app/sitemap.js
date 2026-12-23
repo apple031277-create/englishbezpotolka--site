@@ -1,7 +1,7 @@
 import { client } from "@/lib/sanity/client";
 import { allArticleSlugsQuery, razboryAllSlugsQuery } from "@/lib/sanity/queries";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 export default async function sitemap() {
   const base = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
