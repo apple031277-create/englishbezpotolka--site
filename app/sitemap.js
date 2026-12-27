@@ -4,7 +4,7 @@ import { allArticleSlugsQuery, razboryAllSlugsQuery } from "@/lib/sanity/queries
 export const dynamic = "force-static";
 
 export default async function sitemap() {
-  const base = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const base = process.env.NEXT_PUBLIC_SITE_URL || "https://englishbezpotolka.ru";
   const articles = await client.fetch(allArticleSlugsQuery).catch(() => []);
   const razbory = await client.fetch(razboryAllSlugsQuery).catch(() => []);
 
