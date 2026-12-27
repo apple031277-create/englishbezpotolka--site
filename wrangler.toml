@@ -1,0 +1,6 @@
+name = "englishbezpotolka-site"
+compatibility_date = "2026-12-27"
+
+# Статический сайт: отдаём содержимое папки out как есть, без серверного кода.
+[assets]
+directory = "./out"
