@@ -408,6 +408,26 @@ p:last-child { margin-bottom: 0; }
 .example-bad em, .example-good em {
   font-style: italic; font-family: "Iowan Old Style", Georgia, serif; color: var(--navy);
 }
+
+/* Таблицы в статьях (блок table схемы article) */
+.article-table-wrap { overflow-x: auto; margin: 20px 0; }
+.article-table {
+  width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45;
+  background: var(--paper-alt, #fff); border-radius: 8px; overflow: hidden;
+}
+.article-table caption {
+  caption-side: top; text-align: left; font-weight: 700; margin-bottom: 8px;
+}
+.article-table th, .article-table td {
+  padding: 9px 12px; text-align: left; vertical-align: top;
+  border-bottom: 1px solid color-mix(in srgb, var(--navy, #16324f) 12%, transparent);
+}
+.article-table thead th {
+  background: color-mix(in srgb, var(--navy, #16324f) 7%, transparent);
+  font-weight: 700;
+}
+.article-table tbody th[scope="row"] { font-weight: 600; }
+.article-table tbody tr:last-child th, .article-table tbody tr:last-child td { border-bottom: none; }
 .closing-thought {
   font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic;
   font-size: 18px; color: var(--navy); border-left: 3px solid var(--gold-bright);

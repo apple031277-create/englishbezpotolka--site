@@ -35,6 +35,31 @@ export const portableTextComponents = {
         )}
       </div>
     ),
+    table: ({ value }) => (
+      <div className="article-table-wrap">
+        <table className="article-table">
+          {value.caption && <caption>{value.caption}</caption>}
+          {value.header && value.header.length > 0 && (
+            <thead>
+              <tr>
+                {value.header.map((cell, i) => (
+                  <th key={i}>{cell}</th>
+                ))}
+              </tr>
+            </thead>
+          )}
+          <tbody>
+            {(value.rows || []).map((row, i) => (
+              <tr key={row._key || i}>
+                {(row.cells || []).map((cell, j) =>
+                  j === 0 ? <th key={j} scope="row">{cell}</th> : <td key={j}>{cell}</td>
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    ),
   },
   block: {
     closingThought: ({ children }) => <p className="closing-thought">{children}</p>,

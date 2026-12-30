@@ -67,6 +67,38 @@ export default defineType({
         { type: "image", options: { hotspot: true } },
         {
           type: "object",
+          name: "table",
+          title: "Таблица",
+          fields: [
+            { name: "caption", title: "Подпись (необязательно)", type: "string" },
+            {
+              name: "header",
+              title: "Заголовки колонок (первая может быть пустой)",
+              type: "array",
+              of: [{ type: "string" }],
+            },
+            {
+              name: "rows",
+              title: "Строки",
+              type: "array",
+              of: [
+                {
+                  type: "object",
+                  name: "row",
+                  fields: [
+                    { name: "cells", title: "Ячейки строки", type: "array", of: [{ type: "string" }] },
+                  ],
+                  preview: { select: { title: "cells" } },
+                },
+              ],
+            },
+          ],
+          preview: {
+            select: { title: "caption", subtitle: "header" },
+          },
+        },
+        {
+          type: "object",
           name: "example",
           title: "Пример ❌/✅",
           fields: [
